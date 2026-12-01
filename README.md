@@ -63,6 +63,4 @@ Training agents to play **Super Mario Bros (World 1-1)** from raw pixels and com
 - Super Mario Bros is a Nintendo game. This repository contains only my code, plots and a short GIF of the trained agent; no game files or ROMs are included.
 - Colab notebook run on a free-tier GPU runtime; exact numbers will vary between runs.
 
-## License
 
-MIT, see [LICENSE](LICENSE).
